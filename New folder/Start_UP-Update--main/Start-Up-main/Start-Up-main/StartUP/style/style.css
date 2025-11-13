@@ -1,0 +1,31 @@
+*{border-radius: none;}
+#bug-i-1,#bug-i-2,#bug-i-3,#bug-i-4{
+    margin-left: 10rem;
+}
+#sec-1-bug div div h4,p{
+    margin: 10px;
+}
+#sec-1-bug{margin-top: 9rem;}
+#sec-1-bug div h2{margin: 2rem;}
+#sec-1-bug div p{margin-bottom: 4rem;}
+#sec-2-bug{background-color: rgb(255, 238, 218);}
+
+#sec-2-bug div,#sec-2-img{margin: 7rem 0.5rem 7rem 1rem;}
+#sec-2-bug img{border-radius: 10px;}
+#sec-3-bug1,#sec-3-bug2,#sec-3-bug3,#sec-3-bug4{
+    width: 22rem;
+    margin: 1rem;
+}
+#img-side1,#img-side2{width: 94%;}
+#offerBoxes{width: 94%;}
+#secondTitle{
+background-color: rgb(255, 61, 61);
+color: white;
+padding: 2.8rem 1rem 2.6rem 1rem;
+}
+#firstTitle,#thiredTitle{background-color: black;
+color: white;
+padding: 2rem 1rem 2rem 1rem;}
+#busiBox-1,#busiBox-3{margin-top: 2rem;}
+#sec-4{background-color: rgb(184, 184, 184);}
+#sec-5{background-color: rgb(65, 65, 65);}
